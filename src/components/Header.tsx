@@ -67,7 +67,7 @@ const Header = () => {
               </a>
             ))}
             <a
-              href="https://wa.me/5528999999999"
+              href="https://wa.me/5528999335726"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-accent text-accent-foreground px-6 py-2.5 rounded-md font-semibold text-sm uppercase tracking-wider hover:bg-accent/90 transition-colors"
@@ -108,7 +108,7 @@ const Header = () => {
             </a>
           ))}
           <a
-            href="https://wa.me/5528999999999"
+            href="https://wa.me/5528999335726"
             target="_blank"
             rel="noopener noreferrer"
             className="mx-4 mt-4 bg-accent text-accent-foreground px-6 py-3 rounded-md font-semibold text-center uppercase tracking-wider hover:bg-accent/90 transition-colors"

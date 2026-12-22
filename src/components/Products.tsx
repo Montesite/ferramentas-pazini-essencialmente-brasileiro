@@ -93,7 +93,7 @@ const Products = () => {
             Não encontrou o que procura? Entre em contato conosco!
           </p>
           <a
-            href="https://wa.me/5528999999999"
+            href="https://wa.me/5528999335726"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-sm sm:text-base hover:bg-accent/90 transition-all hover:scale-105"
